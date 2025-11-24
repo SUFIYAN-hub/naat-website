@@ -11,6 +11,7 @@ import {
   uploadImageFile,
   getAudioDuration,
 } from "@/lib/api/storage";
+import AdminAuth from './AdminAuth';
 
 export default function UploadPage() {
   const [loading, setLoading] = useState(false);
@@ -139,6 +140,7 @@ export default function UploadPage() {
   };
 
   return (
+    <AdminAuth>
     <div className="min-h-screen bg-gray-50 py-12">
       <div className="container mx-auto px-4 max-w-3xl">
         <Card className="p-8">
@@ -350,5 +352,6 @@ export default function UploadPage() {
         </Card>
       </div>
     </div>
+    </AdminAuth>
   );
 }
